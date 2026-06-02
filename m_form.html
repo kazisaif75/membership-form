@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pcIST Membership Form</title>
+    <link rel="stylesheet" href="style.css">
+    
+   
+</head>
+<body>
+
+    <h1>Programming Club of IST Membership Form</h1>
+    <h3>“Join the pcIST community and explore the world of technology.”</h3>
+
+    <form>
+        <!-- The 'for' attribute matches the input's 'id' to link them together -->
+        <label for="fname">First name:</label>
+        <input type="text" required placeholder="Enter your first name" id="fname" name="fname">
+        
+        <label for="lname">Last name:</label>
+        <input type="text" placeholder="Enter your last name" id="lname" name="lname">
+        
+        <label for="mail">Email:</label>
+        <input type="email" placeholder="Enter your email" id="mail" name="mail">
+        
+        <label for="phone">Phone:</label>
+        <input type="tel" placeholder="Enter phone number" id="phone" name="phone">
+          
+        <p><strong>Department:</strong></p>
+        <div class="radio-container">
+            <input type="radio" name="dept" id="cse" value="CSE">
+            <label for="cse">CSE</label>
+
+            <input type="radio" name="dept" id="ece" value="ECE">
+            <label for="ece">ECE</label>
+
+            <input type="radio" name="dept" id="bba" value="BBA">
+            <label for="bba">BBA</label>
+
+            <input type="radio" name="dept" id="diploma" value="Diploma">
+            <label for="diploma">Diploma</label>
+        </div>
+
+        <label for="sid">Student ID:</label>
+        <input type="number" placeholder="Enter your ID" name="sid" id="sid">
+        
+        <label for="intrest">Technology/ Area of interest:</label>
+        <input type="text" placeholder="e.g., Web Development" name="intrest" id="intrest">
+
+        <button type="submit">Join pcIST</button>
+    </form>
+
+</body>
+</html>
